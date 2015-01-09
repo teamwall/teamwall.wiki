@@ -22,8 +22,8 @@ http {
         listen 443 ssl;
 
         ssl on;
-        ssl_certificate /Users/benjamin/projects/teamwall/server.crt;
-        ssl_certificate_key /Users/benjamin/projects/teamwall/server.key;
+        ssl_certificate /path/to/certificate/server.crt;
+        ssl_certificate_key /path/to/certificate/server.key;
 
          location / {
             proxy_pass  http://127.0.0.1:3000;
